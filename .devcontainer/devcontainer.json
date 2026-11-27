@@ -1,0 +1,40 @@
+{
+	"name": "HEXWORM · Frontend",
+	"image": "mcr.microsoft.com/devcontainers/typescript-node:26",
+	"forwardPorts": [5173, 4173],
+	"portsAttributes": {
+		"5173": {
+			"label": "Vite dev server",
+			"onAutoForward": "notify"
+		},
+		"4173": {
+			"label": "Vite preview server",
+			"onAutoForward": "notify"
+		}
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"svelte.svelte-vscode",
+				"bradlc.vscode-tailwindcss",
+				"dbaeumer.vscode-eslint",
+				"esbenp.prettier-vscode"
+			],
+			"settings": {
+				"files.associations": {
+					"*.css": "tailwindcss"
+				},
+				"editor.formatOnSave": true,
+				"editor.defaultFormatter": "esbenp.prettier-vscode",
+				"[svelte]": {
+					"editor.defaultFormatter": "svelte.svelte-vscode"
+				},
+				"svelte.enable-ts-plugin": true,
+				"tailwindCSS.experimental.classRegex": [],
+				"css.lint.unknownAtRules": "ignore"
+			}
+		}
+	},
+	"postCreateCommand": "bash -lc 'if [ -f package.json ]; then npm install; else echo \"package.json not found — skipping npm install\"; fi'",
+	"remoteUser": "node"
+}
