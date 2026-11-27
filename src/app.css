@@ -1,0 +1,156 @@
+@import 'tailwindcss';
+@import './styles/theme.css';
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		color-scheme: dark;
+		scroll-behavior: smooth;
+		scrollbar-gutter: stable;
+	}
+
+	body {
+		@apply bg-bg-base font-sans text-text-primary antialiased;
+		min-height: 100dvh;
+		text-rendering: optimizeLegibility;
+	}
+
+	h1,
+	h2,
+	h3,
+	h4 {
+		text-wrap: balance;
+	}
+
+	p {
+		text-wrap: pretty;
+	}
+
+	::selection {
+		background-color: var(--color-accent-primary);
+		color: var(--color-bg-base);
+	}
+
+	:focus-visible {
+		outline: 2px solid var(--color-accent-tech);
+		outline-offset: 3px;
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		html {
+			scroll-behavior: auto;
+		}
+
+		*,
+		::before,
+		::after {
+			animation-duration: 0.01ms !important;
+			animation-iteration-count: 1 !important;
+			transition-duration: 0.01ms !important;
+		}
+	}
+}
+
+/* ==========================================================================
+   Reusable structure & effects
+   ========================================================================== */
+
+@layer components {
+	/*
+	 * Root page wrapper. `clip` (not `hidden`) contains future pop-out
+	 * character overlays without creating a scroll container, which keeps the
+	 * sticky header working and prevents horizontal scrolling on mobile.
+	 */
+	.page-shell {
+		overflow-x: clip;
+	}
+
+	.container-shell {
+		width: 100%;
+		max-width: var(--content-max);
+		margin-inline: auto;
+		padding-inline: 1rem;
+	}
+
+	@media (min-width: 40rem) {
+		.container-shell {
+			padding-inline: 1.5rem;
+		}
+	}
+
+	@media (min-width: 64rem) {
+		.container-shell {
+			padding-inline: 2rem;
+		}
+	}
+
+	/* Chamfered corners — cards -------------------------------------------- */
+	.chamfer-card {
+		clip-path: polygon(
+			var(--chamfer-card) 0,
+			100% 0,
+			100% calc(100% - var(--chamfer-card)),
+			calc(100% - var(--chamfer-card)) 100%,
+			0 100%,
+			0 var(--chamfer-card)
+		);
+	}
+
+	/* Chamfered corners — buttons / compact surfaces ----------------------- */
+	.chamfer-button {
+		clip-path: polygon(
+			var(--chamfer-button) 0,
+			100% 0,
+			100% calc(100% - var(--chamfer-button)),
+			calc(100% - var(--chamfer-button)) 100%,
+			0 100%,
+			0 var(--chamfer-button)
+		);
+	}
+
+	/*
+	 * Faint perspective grid used behind page headers. Fades out towards the
+	 * bottom so placeholder sections stay legible.
+	 */
+	.cyber-grid {
+		background-image:
+			linear-gradient(
+				to right,
+				color-mix(in oklab, var(--color-border) 70%, transparent) 1px,
+				transparent 1px
+			),
+			linear-gradient(
+				to bottom,
+				color-mix(in oklab, var(--color-border) 70%, transparent) 1px,
+				transparent 1px
+			);
+		background-size: 3.5rem 3.5rem;
+		mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 0%, transparent 75%);
+	}
+
+	/* Keyboard-only "skip to content" link. */
+	.skip-link {
+		position: fixed;
+		inset-inline-start: 1rem;
+		top: 1rem;
+		z-index: 100;
+		transform: translateY(-200%);
+		border: 1px solid var(--color-accent-tech);
+		background-color: var(--color-surface);
+		color: var(--color-text-primary);
+		padding: 0.625rem 1rem;
+		font-family: var(--font-mono);
+		font-size: 0.75rem;
+		letter-spacing: 0.12em;
+		text-transform: uppercase;
+		transition: transform 150ms ease-out;
+	}
+
+	.skip-link:focus-visible {
+		transform: translateY(0);
+	}
+}

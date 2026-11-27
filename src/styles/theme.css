@@ -1,0 +1,43 @@
+/*
+ * HEXWORM — design tokens
+ * ----------------------------------------------------------------------------
+ * Single source of truth for every color, font and structural token used by
+ * the site. Tailwind v4 turns each `--color-*` / `--font-*` token into a
+ * utility (e.g. `bg-surface`, `text-accent-primary`, `font-display`), so
+ * components must never hardcode a hex value.
+ */
+
+@theme {
+	/* Surfaces ------------------------------------------------------------- */
+	--color-bg-base: #09090d; /* Matte Obsidian */
+	--color-surface: #13131b;
+	--color-border: #262636;
+
+	/* Accents -------------------------------------------------------------- */
+	--color-accent-primary: #fcee0a; /* Acid Yellow */
+	--color-accent-secondary: #ff2a6d; /* Cyber Magenta */
+	--color-accent-tech: #05d9e8; /* Electric Cyan */
+
+	/* Text ----------------------------------------------------------------- */
+	--color-text-primary: #f4f4f8;
+	--color-text-muted: #9494a8;
+
+	/* Typography ----------------------------------------------------------- */
+	--font-display: 'Chakra Petch', ui-sans-serif, system-ui, sans-serif;
+	--font-sans: 'Inter', ui-sans-serif, system-ui, sans-serif;
+	--font-mono: 'JetBrains Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+	/* Structural rhythm ---------------------------------------------------- */
+	--spacing-section: 6rem;
+}
+
+/*
+ * Non-utility structural tokens. Kept alongside the theme so corner geometry
+ * can be tuned in one place and read by the chamfer utilities in `app.css`.
+ */
+:root {
+	--chamfer-card: 1.25rem;
+	--chamfer-button: 0.625rem;
+	--header-height: 4.5rem;
+	--content-max: 72rem;
+}
