@@ -132,8 +132,30 @@
 		mask-image: radial-gradient(ellipse 90% 70% at 50% 0%, #000 0%, transparent 75%);
 	}
 
-	/* Keyboard-only "skip to content" link. */
-	.skip-link {
+	/*
+	 * Hero atmosphere: CRT scanlines and a fine static film grain. Both are pure
+	 * CSS so no texture asset needs to ship for the effect.
+	 */
+	.scanlines {
+		background-image: repeating-linear-gradient(
+			to bottom,
+			color-mix(in oklab, var(--color-text-primary) 7%, transparent) 0,
+			color-mix(in oklab, var(--color-text-primary) 7%, transparent) 1px,
+			transparent 1px,
+			transparent 4px
+		);
+	}
+
+	.film-grain {
+		background-image: radial-gradient(
+			color-mix(in oklab, var(--color-text-primary) 12%, transparent) 0.5px,
+			transparent 0.5px
+		);
+		background-size: 3px 3px;
+		mix-blend-mode: soft-light;
+	}
+
+	/* Keyboard-only "skip to content" link. */	.skip-link {
 		position: fixed;
 		inset-inline-start: 1rem;
 		top: 1rem;
