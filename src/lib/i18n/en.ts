@@ -25,7 +25,7 @@ export const en = {
 		skipToContent: 'Skip to content'
 	},
 	footer: {
-		tagline: 'Neon-drenched, top-down 2.5D hack-and-slash. Built in public.',
+		tagline: 'A top-down 2.5D hack-and-slash roguelite. Every run rewrites the Spire.',
 		explore: 'Explore',
 		contact: 'Contact',
 		developer: 'Solo Developer',
@@ -35,44 +35,106 @@ export const en = {
 		github: 'GitHub',
 		linkedin: 'LinkedIn',
 		rights: 'All rights reserved.',
-		build: 'Static build — SvelteKit, Tailwind CSS, TypeScript.'
+		build: 'Built with SvelteKit · Tailwind CSS · TypeScript.'
 	},
 	common: {
-		foundation: 'Step 01 · Foundation',
-		placeholderTitle: 'Section under construction',
+		foundation: 'Dossier in progress',
+		placeholderTitle: 'File encrypted',
 		placeholderBody:
-			'The shell, theme tokens and EN/TR localization are live. Page content lands in the next iteration.'
+			'Operative records, system schematics and media unlocks are still sealed. Decryption in progress.'
+	},
+	hero: {
+		micro: 'HEX // 01 — TOP-DOWN 2.5D ROGUELITE',
+		title: 'Breach the Spire. Rewrite the System.',
+		lead: 'A high-velocity 2.5D hack-and-slash roguelite. Chain lethal dashes, stack volatile cyberware payloads, and tear through megacorp server floors.',
+		secondaryCta: 'Meet the Operatives',
+		characterAlt: 'Vex, a blade-first operative edged in acid-yellow light.'
+	},
+	pillars: {
+		eyebrow: 'Run protocol',
+		title: 'Die smarter. Breach deeper.',
+		intro: 'New floor. New build. A new way to break the system.',
+		items: {
+			combat: {
+				index: '01',
+				tag: 'Combat',
+				title: 'Kinetic 2.5D Combat',
+				description:
+					'Split-second dashes, frame-tight parries, relentless melee. Hit hard, cancel harder, and never break the chain.'
+			},
+			payloads: {
+				index: '02',
+				tag: 'Buildcraft',
+				title: 'Volatile Payloads',
+				description:
+					'Stack rogue malware and chrome between runs. Overclock the build, corrupt the stack, or weaponize the crash.'
+			},
+			spires: {
+				index: '03',
+				tag: 'Procedural',
+				title: 'Hostile Server Spires',
+				description:
+					'Shifting vertical arenas guarded by adaptive Black-ICE. The Spire reads your build and rewrites the floor to counter it.'
+			}
+		}
+	},
+	teasers: {
+		eyebrow: 'Next breach',
+		title: 'Two ways in.',
+		items: {
+			characters: {
+				kicker: 'Dossier 01',
+				title: 'Meet the Operatives',
+				description:
+					'Condemned runners, chrome junkies, ex-corp blades. Each brings a signature kit — and a debt that follows them down.',
+				cta: 'Open roster'
+			},
+			systems: {
+				kicker: 'Dossier 02',
+				title: 'Payloads & Spires',
+				description:
+					'The full combat loop, the payload economy, and the Black-ICE waiting on every floor.',
+				cta: 'Open systems'
+			}
+		}
+	},
+	developerBand: {
+		kicker: 'Solo developer',
+		title: 'One developer. One spire.',
+		description:
+			'Designed, engineered and illustrated by Onuralp Yılkın. Every system, every frame, one desk.',
+		cta: 'Read the devlog'
 	},
 	pages: {
 		home: {
-			eyebrow: 'Hack & slash roguelite',
-			title: 'Descend. Die. Rebuild.',
+			eyebrow: 'Top-down 2.5D roguelite',
+			title: 'Breach the Spire. Rewrite the System.',
 			description:
-				'A top-down 2.5D hack-and-slash roguelite set in a neon underworld that rebuilds itself every time you die. Carve through the hex, reassemble your operative, and go down again.'
+				'A high-velocity 2.5D hack-and-slash roguelite. Chain lethal dashes, stack volatile cyberware payloads, and tear through megacorp server floors.'
 		},
 		characters: {
 			eyebrow: 'Roster',
 			title: 'Operatives',
 			description:
-				'A roster of condemned operatives carrying interchangeable cyberware, signature weapons and debts that follow them into every run.'
+				'Condemned runners, chrome junkies, ex-corp blades. Pick a kit, inherit a debt, and take it into the Spire.'
 		},
 		systems: {
 			eyebrow: 'Mechanics',
 			title: 'Systems',
 			description:
-				'Fast, readable combat layered over a hex-grid progression map: build, break and re-wire your operative between descents.'
+				'The full loop: dashes and parries up top, payload economy underneath. Build, break and rewire your operative between breaches.'
 		},
 		media: {
 			eyebrow: 'Gallery',
 			title: 'Media',
 			description:
-				'Trailers, screenshots, key art and the synth-heavy soundtrack — collected here as the campaign comes online.'
+				'Trailers, screenshots, key art, and the soundtrack that keeps the Spire humming.'
 		},
 		developer: {
 			eyebrow: 'Credits',
 			title: 'Developer',
 			description:
-				'HEXWORM is designed, engineered and illustrated by a solo developer. Follow the build log, or get in touch.'
+				'HEXWORM is designed, engineered and illustrated by Onuralp Yılkın. An independent project built in the open — follow the devlog or get in touch.'
 		}
 	}
 } as const;
