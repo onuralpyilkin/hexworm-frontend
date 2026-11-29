@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 1000" width="750" height="1000" fill="none">
+	<defs>
+		<linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#2E2E40" />
+			<stop offset="0.55" stop-color="#14141F" />
+			<stop offset="1" stop-color="#09090F" />
+		</linearGradient>
+		<linearGradient id="coat" x1="0" y1="0" x2="0" y2="1">
+			<stop offset="0" stop-color="#232334" />
+			<stop offset="1" stop-color="#07070C" />
+		</linearGradient>
+		<linearGradient id="hood" x1="0" y1="0" x2="1" y2="1">
+			<stop offset="0" stop-color="#2B2B3C" />
+			<stop offset="0.6" stop-color="#151521" />
+			<stop offset="1" stop-color="#0A0A11" />
+		</linearGradient>
+		<linearGradient id="wire" x1="0" y1="1" x2="1" y2="0">
+			<stop offset="0" stop-color="#FF2A6D" stop-opacity="0.25" />
+			<stop offset="0.5" stop-color="#FF2A6D" />
+			<stop offset="1" stop-color="#FFD3E2" />
+		</linearGradient>
+		<radialGradient id="aura" cx="0.5" cy="0.5" r="0.5">
+			<stop offset="0" stop-color="#FF2A6D" stop-opacity="0.14" />
+			<stop offset="0.6" stop-color="#FF2A6D" stop-opacity="0.04" />
+			<stop offset="1" stop-color="#FF2A6D" stop-opacity="0" />
+		</radialGradient>
+		<filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+			<feGaussianBlur stdDeviation="6" result="blur" />
+			<feMerge>
+				<feMergeNode in="blur" />
+				<feMergeNode in="SourceGraphic" />
+			</feMerge>
+		</filter>
+	</defs>
+
+	<!-- Atmosphere -->
+	<ellipse cx="390" cy="500" rx="320" ry="420" fill="url(#aura)" />
+
+	<!-- Monowire -->
+	<path
+		d="M232 470Q130 530 112 430Q96 342 190 320Q258 306 268 372"
+		stroke="url(#wire)"
+		stroke-width="2.4"
+		stroke-linecap="round"
+		filter="url(#glow)"
+	/>
+	<path d="M232 478Q150 574 84 536" stroke="#FF2A6D" stroke-opacity="0.55" stroke-width="1.2" />
+	<circle cx="120" cy="404" r="2.5" fill="#FFD3E2" filter="url(#glow)" />
+	<circle cx="268" cy="372" r="2.5" fill="#FF2A6D" />
+
+	<!-- Ground shadow -->
+	<ellipse cx="392" cy="950" rx="180" ry="22" fill="#050509" opacity="0.8" />
+	<ellipse cx="392" cy="944" rx="120" ry="12" fill="#FF2A6D" opacity="0.08" filter="url(#glow)" />
+
+	<!-- Legs -->
+	<path d="M340 690 388 698 378 912H326Z" fill="url(#body)" />
+	<path d="M402 700 452 690 468 906H414Z" fill="url(#body)" />
+	<path d="M314 900h74l6 40h-90Z" fill="#0B0B12" stroke="#FF2A6D" stroke-opacity="0.32" />
+	<path d="M404 896h76l6 42h-90Z" fill="#0B0B12" stroke="#05D9E8" stroke-opacity="0.24" />
+	<path d="M336 752 384 760M404 760 456 752" stroke="#05D9E8" stroke-opacity="0.3" stroke-width="2" />
+
+	<!-- Torso -->
+	<path d="M330 250Q360 232 396 230 434 234 462 254L476 362 462 470H330L316 362Z" fill="url(#body)" />
+	<path d="M346 256h100l12 100-62 38-62-38Z" fill="#151523" stroke="#2B2B3D" stroke-width="1.5" />
+	<path d="M330 246 396 288 462 246 474 276 396 324 318 276Z" fill="#232332" stroke="#2E2E40" stroke-width="1.5" />
+
+	<!-- Chest circuit -->
+	<path d="M396 316 418 329v26l-22 13-22-13v-26Z" stroke="#FF2A6D" stroke-width="1.8" fill="#FF2A6D" fill-opacity="0.07" />
+	<path d="M396 330h-12v10h24" stroke="#FF2A6D" stroke-opacity="0.8" stroke-width="1.4" />
+
+	<!-- Coat -->
+	<path d="M318 440 366 456 352 700 364 900 300 916 264 700Z" fill="url(#coat)" stroke="#2A2A3A" stroke-width="1.5" />
+	<path d="M466 440 418 456 438 720 422 914 486 926 516 718Z" fill="url(#coat)" stroke="#2A2A3A" stroke-width="1.5" />
+	<path d="M348 456h96l-10 150-38 26-38-26Z" fill="#0F0F18" />
+	<path d="M324 440h144l-4 22H328Z" fill="#0B0B12" stroke="#05D9E8" stroke-opacity="0.4" />
+
+	<!-- Left arm + hand -->
+	<path d="M328 262 362 280 300 392 272 376Z" fill="url(#body)" />
+	<path d="M292 380 312 396 246 476 222 460Z" fill="url(#body)" />
+	<path d="M228 458 258 452 268 490 236 498Z" fill="#151522" stroke="#FF2A6D" stroke-opacity="0.4" />
+	<path d="M300 392 318 400M284 420 302 428" stroke="#05D9E8" stroke-opacity="0.4" stroke-width="1.6" />
+
+	<!-- Right arm + deck -->
+	<path d="M460 262 492 278 508 348 474 362Z" fill="url(#body)" />
+	<path d="M486 344 510 356 470 410 446 396Z" fill="url(#body)" />
+	<path d="M440 384 478 392 482 420 444 426Z" fill="#0F0F18" stroke="#FF2A6D" stroke-opacity="0.55" />
+	<path d="M450 396h20M452 408h16" stroke="#FF2A6D" stroke-opacity="0.8" stroke-width="1.4" />
+
+	<!-- Head -->
+	<path d="M338 214 334 164Q346 108 396 100 448 110 456 166L454 216Q428 242 396 244 360 242 338 214Z" fill="url(#hood)" />
+	<path d="M334 166Q352 118 396 110 432 118 448 152L420 150Q400 132 376 140 354 150 346 178Z" fill="#1D1D2B" />
+	<path d="M356 176Q378 164 402 170 420 180 420 208 414 236 396 244 374 242 360 218Z" fill="#05050B" />
+	<path d="M364 198 416 194 412 210 368 214Z" fill="#FF2A6D" filter="url(#glow)" />
+	<path d="M364 198 416 194 412 210 368 214Z" fill="#FFE8F0" opacity="0.85" />
+	<path d="M448 168 466 190" stroke="#05D9E8" stroke-opacity="0.5" stroke-width="2" />
+	<circle cx="468" cy="192" r="3" fill="#05D9E8" filter="url(#glow)" />
+
+	<!-- Rim light -->
+	<path d="M338 214 334 164Q346 108 396 100" stroke="#FF2A6D" stroke-width="2.6" stroke-linecap="round" opacity="0.85" filter="url(#glow)" />
+	<path d="M456 166 454 216Q428 242 396 244" stroke="#05D9E8" stroke-width="2" stroke-linecap="round" opacity="0.45" />
+	<path d="M316 362 330 470 300 916" stroke="#FF2A6D" stroke-width="1.8" stroke-linecap="round" opacity="0.4" />
+	<path d="M476 362 462 470 486 926" stroke="#05D9E8" stroke-width="1.8" stroke-linecap="round" opacity="0.35" />
+
+	<!-- Data motes -->
+	<g stroke-width="1.4" fill="none">
+		<path d="M596 220 610 228v16l-14 8-14-8v-16Z" stroke="#FF2A6D" opacity="0.5" />
+		<path d="M170 250 184 258v16l-14 8-14-8v-16Z" stroke="#05D9E8" opacity="0.4" />
+		<path d="M600 640 612 647v14l-12 7-12-7v-14Z" stroke="#FF2A6D" opacity="0.35" />
+	</g>
+	<circle cx="640" cy="430" r="2" fill="#FF2A6D" opacity="0.7" />
+	<circle cx="132" cy="640" r="2" fill="#05D9E8" opacity="0.6" />
+</svg>
