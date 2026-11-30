@@ -105,6 +105,129 @@ export const en = {
 			'Designed, engineered and illustrated by Onuralp Yılkın. Every system, every frame, one desk.',
 		cta: 'Read the devlog'
 	},
+	operatives: {
+		eyebrow: 'Live roster',
+		title: 'Three ways to break a Spire.',
+		intro: 'Same Spire. Three very different ways to leave it in pieces.',
+		statLabels: {
+			speed: 'Speed',
+			damage: 'Damage',
+			breach: 'Breach'
+		},
+		activeLabel: 'Active operative',
+		loadoutLabel: 'Active loadout',
+		signatureLabel: 'Signature move',
+		classLabel: 'Class',
+		weaponLabel: 'Weapon',
+		dex: {
+			vex: {
+				class: 'Breacher',
+				weapon: 'Dual Plasma Katanas',
+				bio: 'Closes distance before the room knows it is a fight. Trades armor for tempo and lets the parry cover the difference.',
+				signature: 'Hex Split',
+				signatureDescription:
+					'A two-blade draw that cuts both sides of the arena and leaves a burning seam between them.',
+				loadout: 'Dual plasma katanas · Reflex chrome · Burn dash'
+			},
+			nyx: {
+				class: 'Netrunner',
+				weapon: 'Monowire Lash',
+				bio: 'Reads the floor before she touches it. Strips Black-ICE, reroutes turrets mid-combo, and leaves with the vault already open.',
+				signature: 'Null Cascade',
+				signatureDescription:
+					'Drives the monowire through the nearest terminal and overloads every linked defense in a chain.',
+				loadout: 'Monowire lash · Ghost deck · Breach lens'
+			},
+			kron: {
+				class: 'Enforcer',
+				weapon: 'Hydraulic Gauntlets',
+				bio: 'Slow until he is not. Walks through suppressive fire, folds cover into scrap, and ends fights with one hydraulic answer.',
+				signature: 'Riot Protocol',
+				signatureDescription:
+					'Slams the deck into a shockwave that only his own gauntlets are heavy enough to stop.',
+				loadout: 'Hydraulic gauntlets · Plated core · Shock vent'
+			}
+		}
+	},
+	systems: {
+		payloads: {
+			eyebrow: 'Payload forge',
+			title: 'Stack the run.',
+			intro: 'Nine modules. Three families. Every slot is a promise you might not survive.',
+			filterLabel: 'Filter payloads',
+			categories: {
+				overclock: 'Overclock',
+				malware: 'Malware',
+				neural: 'Neural'
+			},
+			rarity: {
+				common: 'Common',
+				rare: 'Rare',
+				prototype: 'Prototype'
+			},
+			items: {
+				neonSurge: {
+					title: 'Neon Surge',
+					effect: 'Dash leaves a plasma trail that burns anything crossing it.'
+				},
+				overdriveCore: {
+					title: 'Overdrive Core',
+					effect: 'Trade 20% max health for 40% attack speed until the next breach.'
+				},
+				forkedCircuit: {
+					title: 'Forked Circuit',
+					effect: 'Every third strike arcs to a second target for half damage.'
+				},
+				nullPointer: {
+					title: 'Null Pointer',
+					effect: 'A successful parry injects a null vector: the target’s next attack misses.'
+				},
+				wormseed: {
+					title: 'Wormseed',
+					effect: 'Hits stack a virus. At ten stacks it detonates as corrosive damage.'
+				},
+				logicBomb: {
+					title: 'Logic Bomb',
+					effect: 'Killing a marked elite corrupts nearby Black-ICE for six seconds.'
+				},
+				ghostProtocol: {
+					title: 'Ghost Protocol',
+					effect: 'Dash through enemy fire without taking damage. Once per room.'
+				},
+				synapseLoop: {
+					title: 'Synapse Loop',
+					effect: 'Chain kills refund 15% of your dash cooldown.'
+				},
+				coldRead: {
+					title: 'Cold Read',
+					effect: 'Reveal the next floor’s modifiers before you breach.'
+				}
+			}
+		},
+		spires: {
+			eyebrow: 'Spire sectors',
+			title: 'Two floors. No exit.',
+			intro: 'Each sector rewrites the rules of the run. Learn the floor or feed it.',
+			threatLabel: 'Threat',
+			hazardLabel: 'Hazards',
+			sectors: {
+				dataVault: {
+					code: 'Sector 01',
+					title: 'Data Vault',
+					threat: 'Tier II',
+					hazard:
+						'Coolant lines, collapsing racks, and sentry lattices that rewrite the room as you move.'
+				},
+				blackIceRooftop: {
+					code: 'Sector 02',
+					title: 'Black-ICE Rooftop',
+					threat: 'Tier IV',
+					hazard:
+						'Rain-slick plating, ion squalls, and barrier drones that fold the arena closed in phases.'
+				}
+			}
+		}
+	},
 	pages: {
 		home: {
 			eyebrow: 'Top-down 2.5D roguelite',

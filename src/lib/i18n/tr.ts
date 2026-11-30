@@ -100,6 +100,129 @@ export const tr: Dictionary = {
 			'Tasarımı, kodu ve sanatı Onuralp Yılkın\'a ait. Her sistem, her kare tek elden.',
 		cta: 'Geliştirme günlüğü'
 	},
+	operatives: {
+		eyebrow: 'Aktif kadro',
+		title: 'Kuleyi kırmanın üç yolu.',
+		intro: 'Aynı Kule. Onu paramparça etmenin üç farklı yolu.',
+		statLabels: {
+			speed: 'Hız',
+			damage: 'Hasar',
+			breach: 'Sızma'
+		},
+		activeLabel: 'Aktif operatif',
+		loadoutLabel: 'Aktif yük',
+		signatureLabel: 'İmza hamlesi',
+		classLabel: 'Sınıf',
+		weaponLabel: 'Silah',
+		dex: {
+			vex: {
+				class: 'Kırıcı',
+				weapon: 'Çift Plazma Katana',
+				bio: 'Oda daha dövüş olduğunu anlamadan mesafeyi kapatır. Zırhı tempoya yatırır; açığı parry kapatır.',
+				signature: 'Hex Yarığı',
+				signatureDescription:
+					'Arenanın iki yanını birden kesen çift kılıç çekişi; aralarında yanan bir dikiş bırakır.',
+				loadout: 'Çift plazma katana · Refleks chrome · Yakıcı dash'
+			},
+			nyx: {
+				class: 'Netrunner',
+				weapon: 'Monowire Kamçı',
+				bio: 'Katı dokunmadan okur. Black-ICE\'i soyar, taretleri kombonun ortasında çevirir, kasayı açık bırakıp çıkar.',
+				signature: 'Null Çağlayanı',
+				signatureDescription:
+					'Monowire\'ı en yakın terminale saplar, bağlı tüm savunmaları zincirleme çökertir.',
+				loadout: 'Monowire kamçı · Hayalet deck · Breach lensi'
+			},
+			kron: {
+				class: 'İnfazcı',
+				weapon: 'Hidrolik Gauntlet',
+				bio: 'Yavaş — ta ki yavaş olmayı bırakana kadar. Baskı ateşinin içinden yürür, siperleri hurdaha çevirir, işi tek hidrolik cevapla bitirir.',
+				signature: 'Ayaklanma Protokolü',
+				signatureDescription:
+					'Zemini şok dalgasına çevirir; onu ancak kendi gauntlet\'lerinin ağırlığı durdurabilir.',
+				loadout: 'Hidrolik gauntlet · Zırhlı çekirdek · Şok tahliyesi'
+			}
+		}
+	},
+	systems: {
+		payloads: {
+			eyebrow: 'Payload atölyesi',
+			title: 'Koşuyu yığ.',
+			intro: 'Dokuz modül. Üç aile. Her yuva, belki de ödemeyeceğin bir söz.',
+			filterLabel: 'Payload filtrele',
+			categories: {
+				overclock: 'Overclock',
+				malware: 'Malware',
+				neural: 'Neural'
+			},
+			rarity: {
+				common: 'Yaygın',
+				rare: 'Nadir',
+				prototype: 'Prototip'
+			},
+			items: {
+				neonSurge: {
+					title: 'Neon Dalgası',
+					effect: 'Dash geride bir plazma izi bırakır; üzerinden geçen her şeyi yakar.'
+				},
+				overdriveCore: {
+					title: 'Overdrive Çekirdeği',
+					effect: 'Bir sonraki sızmaya kadar maksimum canının %20\'sini %40 saldırı hızına çevir.'
+				},
+				forkedCircuit: {
+					title: 'Çatallı Devre',
+					effect: 'Her üçüncü vuruş, ikinci bir hedefe yarım hasarla sıçrar.'
+				},
+				nullPointer: {
+					title: 'Null Pointer',
+					effect: 'Başarılı bir parry null vektör enjekte eder: hedefin sıradaki saldırısı boşa gider.'
+				},
+				wormseed: {
+					title: 'Solucan Tohumu',
+					effect: 'Vuruşlar virüs biriktirir. On yığında aşındırıcı hasarla patlar.'
+				},
+				logicBomb: {
+					title: 'Mantık Bombası',
+					effect: 'İşaretli bir eliti öldürmek, yakındaki Black-ICE\'i altı saniyeliğine bozar.'
+				},
+				ghostProtocol: {
+					title: 'Hayalet Protokolü',
+					effect: 'Düşman ateşinin içinden hasar almadan dash\'le. Oda başına bir kez.'
+				},
+				synapseLoop: {
+					title: 'Sinaps Döngüsü',
+					effect: 'Zincirleme öldürmeler dash bekleme sürenin %15\'ini geri verir.'
+				},
+				coldRead: {
+					title: 'Soğuk Okuma',
+					effect: 'Sızmadan önce bir sonraki katın modifikasyonlarını gör.'
+				}
+			}
+		},
+		spires: {
+			eyebrow: 'Kule sektörleri',
+			title: 'İki kat. Çıkış yok.',
+			intro: 'Her sektör koşunun kurallarını yeniden yazar. Katı öğren ya da ona yem ol.',
+			threatLabel: 'Tehdit',
+			hazardLabel: 'Tehlikeler',
+			sectors: {
+				dataVault: {
+					code: 'Sektör 01',
+					title: 'Veri Kasası',
+					threat: 'Seviye II',
+					hazard:
+						'Soğutma hatları, çöken raflar ve sen ilerledikçe odayı yeniden yazan sentry kafesleri.'
+				},
+				blackIceRooftop: {
+					code: 'Sektör 02',
+					title: 'Black-ICE Çatısı',
+					threat: 'Seviye IV',
+					hazard:
+						'Yağmurdan kaygan plakalar, iyon fırtınaları ve arenayı faz faz kapatan bariyer dronları.'
+				}
+			}
+		}
+	},
 	pages: {
 		home: {
 			eyebrow: 'Tepeden bakışlı 2.5D roguelite',
