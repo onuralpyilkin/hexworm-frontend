@@ -4,8 +4,9 @@
 	let {
 		eyebrow,
 		title,
-		description
-	}: { eyebrow: string; title: string; description: string } = $props();
+		description,
+		status = true
+	}: { eyebrow: string; title: string; description: string; status?: boolean } = $props();
 </script>
 
 <section class="relative isolate overflow-hidden border-b border-border">
@@ -34,11 +35,13 @@
 			{description}
 		</p>
 
-		<p
-			class="mt-8 inline-flex items-center gap-2 border border-border bg-surface/70 px-3 py-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-text-muted"
-		>
-			<span class="size-1.5 animate-pulse bg-accent-primary" aria-hidden="true"></span>
-			{i18n.t('common.foundation')}
-		</p>
+		{#if status}
+			<p
+				class="mt-8 inline-flex items-center gap-2 border border-border bg-surface/70 px-3 py-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-text-muted"
+			>
+				<span class="size-1.5 animate-pulse bg-accent-primary" aria-hidden="true"></span>
+				{i18n.t('common.foundation')}
+			</p>
+		{/if}
 	</div>
 </section>
