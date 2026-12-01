@@ -228,6 +228,70 @@ export const en = {
 			}
 		}
 	},
+	media: {
+		gallery: {
+			eyebrow: 'Visual archive',
+			title: 'Frames from the Spire.',
+			intro:
+				'Environment studies and operative renders from inside the Spire. Open any frame for the full view.',
+			categories: {
+				environment: 'Environment',
+				operative: 'Operative'
+			},
+			lightbox: {
+				label: 'Media viewer',
+				close: 'Close viewer',
+				previous: 'Previous frame',
+				next: 'Next frame'
+			},
+			items: {
+				spire: {
+					title: 'Spire Crown',
+					caption: 'The megacorp spine, seen from the upper transit ring.'
+				},
+				dataVault: {
+					title: 'Data Vault',
+					caption: 'Sector 01 — a coolant-fed vault behind three layers of Black-ICE.'
+				},
+				blackIceRooftop: {
+					title: 'Black-ICE Rooftop',
+					caption: 'Sector 02 — rain, ion squalls, and a helipad that never stays clear.'
+				},
+				vex: {
+					title: 'VEX',
+					caption: 'Breacher. Dual plasma katanas. No patience.'
+				},
+				nyx: {
+					title: 'NYX',
+					caption: 'Netrunner. Monowire lash. Already inside your deck.'
+				},
+				kron: {
+					title: 'KRON',
+					caption: 'Enforcer. Hydraulic gauntlets. One answer, repeated.'
+				}
+			}
+		},
+		specs: {
+			eyebrow: 'Deployment',
+			title: 'System specs',
+			intro: 'What the Spire asks of your rig. Below minimum is not a supported configuration.',
+			columns: {
+				spec: 'Spec',
+				minimum: 'Minimum',
+				recommended: 'Recommended'
+			},
+			rows: {
+				os: 'OS',
+				cpu: 'Processor',
+				ram: 'Memory',
+				gpu: 'Graphics',
+				storage: 'Storage',
+				display: 'Display'
+			},
+			footnote:
+				'Targets 1080p at 60 fps on the recommended tier. SSD required for sector streaming; HDD is not supported.'
+		}
+	},
 	pages: {
 		home: {
 			eyebrow: 'Top-down 2.5D roguelite',
@@ -251,7 +315,7 @@ export const en = {
 			eyebrow: 'Gallery',
 			title: 'Media',
 			description:
-				'Trailers, screenshots, key art, and the soundtrack that keeps the Spire humming.'
+				'Concept frames from inside the Spire, plus the specs your rig needs to survive it.'
 		},
 		developer: {
 			eyebrow: 'Credits',

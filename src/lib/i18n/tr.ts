@@ -223,6 +223,70 @@ export const tr: Dictionary = {
 			}
 		}
 	},
+	media: {
+		gallery: {
+			eyebrow: 'Görsel arşiv',
+			title: 'Kule’den kareler.',
+			intro:
+				'Kule’nin içinden ortam çalışmaları ve operatif görselleri. Tam görünüm için bir kareye dokun.',
+			categories: {
+				environment: 'Ortam',
+				operative: 'Operatif'
+			},
+			lightbox: {
+				label: 'Medya görüntüleyici',
+				close: 'Görüntüleyiciyi kapat',
+				previous: 'Önceki kare',
+				next: 'Sonraki kare'
+			},
+			items: {
+				spire: {
+					title: 'Kule Tacı',
+					caption: 'Mega-şirket omurgası, üst geçiş halkasından.'
+				},
+				dataVault: {
+					title: 'Veri Kasası',
+					caption: 'Sektör 01 — üç kat Black-ICE’in arkasındaki soğutmalı kasa.'
+				},
+				blackIceRooftop: {
+					title: 'Black-ICE Çatısı',
+					caption: 'Sektör 02 — yağmur, iyon fırtınaları ve hiç boşalmayan bir helikopter pisti.'
+				},
+				vex: {
+					title: 'VEX',
+					caption: 'Kırıcı. Çift plazma katana. Sabrı yok.'
+				},
+				nyx: {
+					title: 'NYX',
+					caption: 'Netrunner. Monowire kamçı. Çoktan deck’inin içinde.'
+				},
+				kron: {
+					title: 'KRON',
+					caption: 'İnfazcı. Hidrolik gauntlet. Tek cevap, tekrar tekrar.'
+				}
+			}
+		},
+		specs: {
+			eyebrow: 'Kurulum',
+			title: 'Sistem gereksinimleri',
+			intro: 'Kule’nin senden istediği. Minimumun altı desteklenmez.',
+			columns: {
+				spec: 'Bileşen',
+				minimum: 'Minimum',
+				recommended: 'Önerilen'
+			},
+			rows: {
+				os: 'İşletim sistemi',
+				cpu: 'İşlemci',
+				ram: 'Bellek',
+				gpu: 'Ekran kartı',
+				storage: 'Depolama',
+				display: 'Ekran'
+			},
+			footnote:
+				'Önerilen seviyede 1080p 60 fps hedeflenir. Sektör akışı için SSD zorunlu; HDD desteklenmez.'
+		}
+	},
 	pages: {
 		home: {
 			eyebrow: 'Tepeden bakışlı 2.5D roguelite',
@@ -246,7 +310,7 @@ export const tr: Dictionary = {
 			eyebrow: 'Galeri',
 			title: 'Medya',
 			description:
-				'Fragmanlar, ekran görüntüleri, ana görseller ve Kule\'yi ayakta tutan soundtrack.'
+				'Kule’nin içinden konsept kareler ve seni içeri sokacak donanım gereksinimleri.'
 		},
 		developer: {
 			eyebrow: 'Künye',
