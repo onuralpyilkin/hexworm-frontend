@@ -33,10 +33,7 @@ export const tr: Dictionary = {
 		build: 'SvelteKit · Tailwind CSS · TypeScript ile geliştirildi.'
 	},
 	common: {
-		foundation: 'Dosya hazırlanıyor',
-		placeholderTitle: 'Dosya şifreli',
-		placeholderBody:
-			'Operatif kayıtları, sistem şemaları ve medya kilidi henüz kapalı. Şifre çözülüyor.'
+		foundation: 'Dosya hazırlanıyor'
 	},
 	hero: {
 		micro: 'HEX // 01 — TEPEDEN BAKIŞLI 2.5D ROGUELITE',
@@ -285,6 +282,71 @@ export const tr: Dictionary = {
 			},
 			footnote:
 				'Önerilen seviyede 1080p 60 fps hedeflenir. Sektör akışı için SSD zorunlu; HDD desteklenmez.'
+		}
+	},
+	developer: {
+		kicker: 'Tek geliştirici',
+		role: 'Bilgisayar Mühendisi · Oyun Geliştirici · HEXWORM’un tek yaratıcısı',
+		bio: 'Endüstriyel oyun teknolojilerinde çalışan bir bilgisayar mühendisi. HEXWORM’u tek başıma tasarlayıp geliştiriyorum: savaş, sistemler, shader’lar ve okuduğun bu site. Okunaklı dövüşleri ve araya girmeyen arayüzleri önemsiyorum.',
+		journeyTitle: 'Yolculuk',
+		stackTitle: 'Teknik dosya',
+		contactTitle: 'Doğrudan hat',
+		contactNote: 'İş birlikleri, devlog soruları ve gerçekten yayına giren işler için.',
+		timeline: {
+			spark: {
+				title: 'İlk Kıvılcım ve Kendi Kendine Unity',
+				description:
+					'İlkokulda bilgisayar mühendisi olmaya karar verdi; lisede Unity’yi kendi başına öğrenmeye başladı.'
+			},
+			academy: {
+				title: 'Bilgisayar Mühendisliği ve Google Akademisi',
+				description:
+					'Üniversitede güçlü bir algoritma ve yazılım mühendisliği temeli kurarken Unity becerilerini derinleştirdi; Google Türkiye Oyun ve Uygulama Akademisi’ni sertifikalı bir projeyle tamamladı.'
+			},
+			industry: {
+				title: 'Endüstriyel Oyun Teknolojileri (Uzaktan)',
+				description:
+					'Oyun teknolojileriyle endüstriyel ve sektörel çözümler geliştiren bir şirkette staj yaptı; ardından tam zamanlı katıldı ve hâlâ uzaktan çalışıyor.'
+			},
+			independent: {
+				title: 'Bağımsız Projeler ve Görsel Tasarım',
+				description:
+					'Boş zamanlarında solo oyun ve web projeleri geliştiriyor; mühendislikle UX/UI zanaatını birleştirmek için Görsel İletişim Tasarımı’nda yüksek lisans yapıyor.'
+			}
+		},
+		stack: {
+			game: 'Oyun ve Etkileşim',
+			web: 'Web ve Backend',
+			design: 'Tasarım ve İş Akışı'
+		},
+		devlog: {
+			eyebrow: 'Geliştirme günlüğü',
+			title: 'Tezgâhtan.',
+			intro:
+				'HEXWORM yapımından kısa teknik notlar. Koddan hızlı koşan yol haritaları yok.',
+			status: {
+				completed: 'Tamamlandı',
+				inProgress: 'Sürüyor',
+				active: 'Aktif'
+			},
+			entries: {
+				combat: {
+					title: 'Çekirdek Savaş ve 2.5D İzometrik Kamera Prototipi (Unity)',
+					body: 'Dash, parry ve hit-stop gri kutu arenada oynanabilir durumda. İzometrik kamera operatifi sabit eğimle takip ediyor, yön değişimlerinde yumuşuyor.'
+				},
+				payloads: {
+					title: 'Payload ve Chrome Sinerji Mimarisi',
+					body: 'Dokuz modül ailesi birleştirilebilir etki düğümleri olarak modellendi. Her build’in bir bedeli olması için yığın limitleri ve bozulma kuralları ayarlanıyor.'
+				},
+				art: {
+					title: 'Cel-Shaded Sanat Yönetimi ve Görsel Kimlik',
+					body: 'İki tonlu shader, mürekkep konturu ve asit/magenta/cyan paleti sabitlendi. Nihai operatif silüetleri build’e taşınıyor.'
+				},
+				dossier: {
+					title: 'Herkese Açık Web Dosyası ve Oynanabilir Demo Hazırlığı',
+					body: 'Bu site artık herkese açık dosya: kadro, sistemler, medya ve gereksinimler. Sıradaki eşik, tek operatif ve tek tam sektörle oynanabilir bir dilim.'
+				}
+			}
 		}
 	},
 	pages: {

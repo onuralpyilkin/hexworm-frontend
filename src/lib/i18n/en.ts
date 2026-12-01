@@ -38,10 +38,7 @@ export const en = {
 		build: 'Built with SvelteKit · Tailwind CSS · TypeScript.'
 	},
 	common: {
-		foundation: 'Dossier in progress',
-		placeholderTitle: 'File encrypted',
-		placeholderBody:
-			'Operative records, system schematics and media unlocks are still sealed. Decryption in progress.'
+		foundation: 'Dossier in progress'
 	},
 	hero: {
 		micro: 'HEX // 01 — TOP-DOWN 2.5D ROGUELITE',
@@ -290,6 +287,71 @@ export const en = {
 			},
 			footnote:
 				'Targets 1080p at 60 fps on the recommended tier. SSD required for sector streaming; HDD is not supported.'
+		}
+	},
+	developer: {
+		kicker: 'Solo developer',
+		role: 'Computer Engineer · Game Developer · Solo Creator of HEXWORM',
+		bio: 'Computer engineer in industrial game tech. I design and build HEXWORM solo — combat, systems, shaders and the web you are reading. I care about readable fights and interfaces that stay out of the way.',
+		journeyTitle: 'Journey',
+		stackTitle: 'Technical dossier',
+		contactTitle: 'Direct line',
+		contactNote: 'For collaborations, devlog questions, or work that ships.',
+		timeline: {
+			spark: {
+				title: 'Early Spark & Self-Taught Unity',
+				description:
+					'Decided to become a computer engineer in elementary school; started teaching himself Unity in high school.'
+			},
+			academy: {
+				title: 'Computer Engineering & Google Academy',
+				description:
+					'Built strong algorithm and software engineering foundations at university while deepening Unity skills; completed Google Turkey’s Game and App Academy with a certified project.'
+			},
+			industry: {
+				title: 'Industrial Game Tech (Remote)',
+				description:
+					'Interned at a company building industrial and sectoral solutions with game technologies, then joined full-time and continues working there remotely.'
+			},
+			independent: {
+				title: 'Independent Projects & Visual Design',
+				description:
+					'Builds solo game and web projects in his spare time while pursuing a Master’s in Visual Communication Design to merge engineering with UX/UI craft.'
+			}
+		},
+		stack: {
+			game: 'Game & Interactive',
+			web: 'Web & Backend',
+			design: 'Design & Workflow'
+		},
+		devlog: {
+			eyebrow: 'Devlog',
+			title: 'From the workbench.',
+			intro:
+				'Short technical entries from the HEXWORM build. No roadmaps that outrun the code.',
+			status: {
+				completed: 'Completed',
+				inProgress: 'In progress',
+				active: 'Active'
+			},
+			entries: {
+				combat: {
+					title: 'Core Combat & 2.5D Isometric Camera Prototype (Unity)',
+					body: 'Dash, parry and hit-stop are playable in a gray-box arena. The isometric camera tracks the operative at a fixed pitch and eases through direction changes.'
+				},
+				payloads: {
+					title: 'Payload & Chrome Synergy Architecture',
+					body: 'Nine module families are modelled as composable effect nodes. Stack limits and corruption rules are being tuned so every build carries a cost.'
+				},
+				art: {
+					title: 'Cel-Shaded Art Direction & Visual Identity',
+					body: 'The two-tone shader, ink outline and acid/magenta/cyan palette are locked. Final operative silhouettes are moving into the build.'
+				},
+				dossier: {
+					title: 'Public Web Dossier & Playable Demo Prep',
+					body: 'This site is now the public dossier: roster, systems, media and specs. The next milestone is a playable slice with one operative and one full spire sector.'
+				}
+			}
 		}
 	},
 	pages: {
