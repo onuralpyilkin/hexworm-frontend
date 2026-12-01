@@ -1,6 +1,7 @@
 <script lang="ts">
+	import DeveloperProfile from '#lib/components/DeveloperProfile.svelte';
+	import DevlogFeed from '#lib/components/DevlogFeed.svelte';
 	import PageHeader from '#lib/components/PageHeader.svelte';
-	import PlaceholderPanel from '#lib/components/PlaceholderPanel.svelte';
 	import { site } from '#lib/config/site.ts';
 	import { i18n } from '#lib/i18n/index.svelte.ts';
 </script>
@@ -14,6 +15,8 @@
 	eyebrow={i18n.t('pages.developer.eyebrow')}
 	title={i18n.t('pages.developer.title')}
 	description={i18n.t('pages.developer.description')}
+	status={false}
 />
 
-<PlaceholderPanel code="05" />
+<DeveloperProfile />
+<DevlogFeed />
