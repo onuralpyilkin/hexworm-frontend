@@ -1,114 +1,110 @@
-# HEXWORM — Frontend
+# HEXWORM — Official Promotional Web Showcase
 
-Static promotional site for **HEXWORM**, a fictional top-down 2.5D hack-and-slash
-roguelite (Hades-style combat, Cyberpunk: Edgerunners cel-shaded anime look).
+**HEXWORM** is a fictional top-down 2.5D cyberpunk hack-and-slash roguelite concept, created as a User Experience & Responsive Web Design showcase for the **GİT506 User Experience Design** course in the **Visual Communication Design Master's Program at Anadolu University**.
 
-This repository currently contains **Step 1: the foundation** — the design system,
-the global shell (navbar / footer), EN/TR localization and five prerendered routes.
-Page content and parallax art land in the next iteration.
+**[View the live demo →](https://onuralpyilkin.github.io/hexworm-frontend/)**
 
-## Stack
+---
 
-| Concern      | Choice                                                    |
-| ------------ | --------------------------------------------------------- |
-| Framework    | Svelte 5 (runes) + SvelteKit 3                            |
-| Language     | TypeScript (strict)                                       |
-| Styling      | Tailwind CSS v4 via `@tailwindcss/vite`                   |
-| Output       | `@sveltejs/adapter-static` → fully prerendered static site |
-| i18n         | Zero-dependency, type-safe rune store (EN default / TR)   |
-| Dev env      | Dev Container — Node.js LTS TypeScript image              |
+## Overview
 
-## Quick start
+HEXWORM presents a complete promotional dossier for a game that does not exist: a five-page, fully bilingual site built around a neon-drenched descent into megacorp server spires. The work focuses on what sits behind the fiction — a token-driven visual language, layered motion with accessibility fallbacks, and layouts that hold together from 390px to 1440px.
+
+## Features & UX Highlights
+
+### Multi-page static architecture
+
+- Five prerendered routes: `/`, `/characters`, `/systems`, `/media` and `/developer`.
+- Full EN/TR localization backed by a typed dictionary, a persisted locale and synchronized `<html lang>`.
+- Trailing-slash output plus a `404.html` fallback for dependable static hosting.
+
+### "Elegant Cyberpunk" design system
+
+- Every colour, type role and structural measure is defined once in `src/styles/theme.css`.
+- Chamfered surfaces via `clip-path`, technical mono labelling, and an acid-yellow / magenta / cyan accent system.
+- A three-layer, GPU-accelerated mouse parallax on desktop: rAF-throttled `translate3d`, tiered and opposing depths.
+- Pop-out character overlays that intentionally escape card and hero boundaries, safely contained by `overflow-x: clip`.
+
+### Responsive and accessible by default
+
+- Mobile-first layouts verified at **390px**, **768px** and **1440px** with zero horizontal overflow.
+- Coarse-pointer and `prefers-reduced-motion` safeguards disable parallax, hover lifts and entrance motion where appropriate.
+- 44px minimum touch targets, visible focus states, keyboard navigation, focus trapping in the media lightbox and focus restoration in the mobile drawer.
+
+## Pages
+
+| Route | Experience |
+| --- | --- |
+| `/` | Three-plane parallax hero, gameplay pillars, dossier teasers and the solo-developer credit |
+| `/characters` | Interactive operative roster with pop-out cards, stat meters and a live loadout dossier |
+| `/systems` | Filterable payload explorer and atmospheric spire-sector showcases |
+| `/media` | Concept-art gallery with a keyboard-accessible lightbox and Minimum / Recommended specs |
+| `/developer` | Journey timeline, technical stack dossier, direct contact links and the HEXWORM devlog |
+
+## Tech Stack
+
+| Layer | Technology |
+| --- | --- |
+| Framework | SvelteKit 3 with Svelte 5 runes |
+| Styling | Tailwind CSS v4 via `@tailwindcss/vite` |
+| Language | TypeScript (strict) |
+| Build | Vite 8 and `@sveltejs/adapter-static` |
+| Deployment | GitHub Actions → GitHub Pages |
+| Tooling | Dev Container, svelte-check, npm |
+
+## Project Structure
+
+```text
+.
+├── .github/workflows/deploy.yml   # GitHub Pages build and deploy
+├── .devcontainer/                 # Node LTS development container
+├── src/
+│   ├── app.css                    # base styles and reusable utilities
+│   ├── app.html                   # fonts and document shell
+│   ├── styles/theme.css           # design tokens: colour, type, geometry
+│   ├── lib/
+│   │   ├── components/            # shell, hero, roster, media and devlog UI
+│   │   ├── config/                # assets, navigation and site metadata
+│   │   ├── data/                  # typed operatives, systems, media, developer
+│   │   └── i18n/                  # EN/TR dictionaries and the rune locale store
+│   └── routes/                    # the five prerendered routes
+├── static/                        # favicon, robots.txt, .nojekyll and artwork
+├── vite.config.ts                 # adapter-static, base path and dev server
+└── package.json
+```
+
+## Local Development
+
+Requires **Node.js 22.17+** (SvelteKit 3).
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173 (binds 0.0.0.0 for containers)
+npm run dev       # http://localhost:5173
+npm run check     # TypeScript + Svelte diagnostics
+npm run build     # static output in build/
+npm run preview   # serve the production build on :4173
 ```
 
-Or open the folder in VS Code and **Reopen in Container** — `.devcontainer/`
-forwards 5173/4173 and installs dependencies on create.
+## Build & Deployment
 
-### Scripts
-
-```bash
-npm run dev     # Vite dev server
-npm run build   # static build → build/
-npm run preview # serve the production build on http://localhost:4173
-npm run check   # svelte-check (TypeScript + Svelte, 0 errors required)
-```
-
-## GitHub Pages deployment
-
-`vite.config.ts` configures `adapter-static` (`pages: 'build'`, `assets: 'build'`,
-`strict: true`, no SPA fallback) and reads an optional `BASE_PATH` for project
-sub-paths:
+The site is a full static prerender: `adapter-static` writes `build/`, including `.nojekyll` and a `404.html` fallback. To deploy under a project sub-path, provide `BASE_PATH`:
 
 ```bash
 BASE_PATH=/hexworm-frontend npm run build
 ```
 
-With `BASE_PATH` set, `kit.paths.base` is applied to every link through the
-`resolve()` helper in `src/lib/config/navigation.ts`, so the same build works at
-`https://<user>.github.io/hexworm-frontend/` and locally at `/`.
+All asset and navigation URLs are produced through `asset()` and `resolve()` from `$app/paths`, so the same build works at a domain root or under `username.github.io/repo-name/` without rewrites.
 
-Publish the contents of `build/` (including `static/.nojekyll`, which prevents
-GitHub Pages from stripping the `_app` directory).
+Pushes to `main` run `.github/workflows/deploy.yml`, which builds with the `base_path` reported by `actions/configure-pages` and deploys through GitHub Pages with `pages: write` and `id-token: write` permissions.
 
-> **Note — SvelteKit 3 config location.** SvelteKit 3 removed `svelte.config.js`
-> entirely: a leftover file now triggers a hard build error. All options that
-> used to live there (adapter, `paths.base`, `compilerOptions`) are passed to the
-> `sveltekit()` Vite plugin in `vite.config.ts`.
+## Internationalization
 
-## Project structure
+- English is the default and the prerendered locale; Turkish is type-checked against the English dictionary, so a missing key fails `npm run check`.
+- The chosen locale persists to `localStorage` and updates `document.documentElement.lang`.
+- All visible copy lives in `src/lib/i18n/en.ts` and `src/lib/i18n/tr.ts` and is read through the typed `i18n.t(...)` helper.
 
-```
-.devcontainer/devcontainer.json   Node LTS container, ports, extensions, postCreate
-src/
-├── app.html                      Fonts (Chakra Petch / Inter / JetBrains Mono), favicon
-├── app.css                       Tailwind entry + base styles + chamfer/utilities
-├── styles/theme.css              ⭐ single source of truth for colors & tokens
-├── lib/
-│   ├── components/               Navbar, Footer, PageHeader, PlaceholderPanel,
-│   │                             Wordmark, LanguageToggle, WishlistButton
-│   ├── config/                    nav items, site metadata, base-aware `navHref()`
-│   └── i18n/                      en.ts, tr.ts, index.svelte.ts (rune store)
-└── routes/
-    ├── +layout.ts                prerender + trailingSlash: 'always'
-    ├── +layout.svelte            shell: skip link, navbar, main, footer
-    ├── +page.svelte              /
-    ├── characters/+page.svelte   /characters   (Operatives)
-    ├── systems/+page.svelte      /systems
-    ├── media/+page.svelte        /media
-    └── developer/+page.svelte    /developer
-static/                           favicon.svg, robots.txt, .nojekyll
-```
+## Author & License
 
-## Theming rules
+Designed and engineered by **Onuralp Yılkın** — Computer Engineer, game developer and solo creator of HEXWORM.
 
-- Every color, font and corner geometry token lives in `src/styles/theme.css`
-  (`@theme` + `:root`).
-- **Never hardcode a hex value in a Svelte component.** Consume the generated
-  Tailwind utilities: `bg-bg-base`, `bg-surface`, `border-border`,
-  `text-text-primary`, `text-text-muted`, `text-accent-primary`,
-  `text-accent-secondary`, `text-accent-tech`, `font-display`, `font-sans`,
-  `font-mono`.
-- Corner treatment: `.chamfer-card` and `.chamfer-button` (`clip-path`) from
-  `src/app.css`; the `.page-shell` wrapper uses `overflow-x: clip` so future
-  pop-out character art can never cause horizontal scrolling on mobile.
-
-## Localization
-
-- `src/lib/i18n/en.ts` is the dictionary contract; `tr.ts` is type-checked
-  against it, so a missing Turkish key fails `npm run check`.
-- Components read strings with `i18n.t('pages.home.title')` — dot paths are
-  type-checked (`TranslationKey`), and `{token}` interpolation is supported.
-- The locale is a rune (`$state<'en' | 'tr'>('en')`). It is persisted to
-  `localStorage` (`hexworm.locale`), restored after hydration, and mirrored to
-  `document.documentElement.lang`. Prerendered HTML is always English.
-
-## Imports
-
-SvelteKit 3 uses Node subpath imports instead of the old `$lib` alias. Internal
-modules are imported from `#lib/…` (mapped in `package.json`) and, because Node
-resolves those targets literally, the import must include its extension —
-e.g. `#lib/config/site.ts` or `#lib/i18n/index.svelte.ts`.
+© 2026 Onuralp Yılkın. All rights reserved. HEXWORM is a fictional concept; all names, factions and technologies belong to the project's fiction.

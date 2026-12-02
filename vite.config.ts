@@ -5,11 +5,11 @@ import { defineConfig } from 'vite';
 
 /**
  * GitHub Pages project sites are served from `https://<user>.github.io/<repo>/`,
- * so the site needs to know its sub-path. Pass it at build time:
+ * so the site needs to know its sub-path. GitHub Actions passes it at build time:
  *
- *   BASE_PATH=/hexworm-frontend npm run build
+ *   BASE_PATH=/hexworm npm run build
  *
- * Locally the base defaults to `''` (served from the domain root).
+ * Locally (and under `vite dev`) the base stays `''` — served from the root.
  */
 function resolveBasePath(value: string | undefined): '' | `/${string}` {
 	const candidate = (value ?? '').trim().replace(/\/+$/, '');
@@ -25,17 +25,24 @@ export default defineConfig({
 	plugins: [
 		tailwindcss(),
 		sveltekit({
-			// NOTE: SvelteKit 3 no longer reads `svelte.config.js` — all kit options
-			// (including the adapter) live here, in the `sveltekit()` Vite plugin.
+			// NOTE: SvelteKit 3 no longer reads `svelte.config.js` — it is unsupported
+			// and triggers a hard build error. All kit options (adapter, paths, etc.)
+			// live here, in the `sveltekit()` Vite plugin.
 			adapter: adapter({
 				pages: 'build',
 				assets: 'build',
-				fallback: undefined,
+				// GitHub Pages serves this for unknown paths; the app shell routes it.
+				fallback: '404.html',
 				precompress: false,
 				strict: true
 			}),
 			paths: {
-				base: resolveBasePath(process.env.BASE_PATH)
+				// Under `vite dev` always serve from the root. For builds, honour the
+				// BASE_PATH that actions/configure-pages hands the workflow.
+				base: resolveBasePath(process.argv.includes('dev') ? '' : process.env.BASE_PATH),
+				// Emit absolute `{base}/...` URLs in prerendered HTML instead of
+				// page-relative ones, so sub-path deployments are unambiguous.
+				relative: false
 			},
 			compilerOptions: {
 				// Force runes mode for the project, except for libraries.
