@@ -1,20 +1,20 @@
 /**
  * Swappable artwork registry.
  *
- * Final AI-rendered `.webp` art will replace these SVGs. Update a path below
- * (one line per asset) and every component picks it up automatically —
- * components never reference `static/` paths directly.
+ * Final `.webp` artwork lives in `static/images/`. Update a path below (one line
+ * per asset) and every component picks it up automatically — components never
+ * reference `static/` paths directly.
  */
 export const assets = {
-	heroBackdrop: 'images/bg-spire-hero.svg',
-	heroCharacter: 'images/char-vex.svg',
+	heroBackdrop: 'images/bg-spire-hero.webp',
+	heroCharacter: 'images/char-vex.webp',
 	characters: {
-		vex: 'images/char-vex.svg',
-		nyx: 'images/char-nyx.svg',
-		kron: 'images/char-kron.svg'
+		vex: 'images/char-vex.webp',
+		nyx: 'images/char-nyx.webp',
+		kron: 'images/char-kron.webp'
 	},
 	biomes: {
-		dataVault: 'images/bg-data-vault.svg',
-		blackIceRooftop: 'images/bg-blackice-rooftop.svg'
+		dataVault: 'images/bg-data-vault.webp',
+		blackIceRooftop: 'images/bg-blackice-rooftop.webp'
 	}
 } as const;

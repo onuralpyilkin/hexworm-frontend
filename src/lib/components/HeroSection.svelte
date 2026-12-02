@@ -144,8 +144,8 @@
 				draggable="false"
 			/>
 		</div>
-		<div class="absolute inset-0 bg-linear-to-t from-bg-base/95 via-bg-base/45 to-bg-base/5"></div>
-		<div class="absolute inset-0 bg-linear-to-r from-bg-base/80 via-bg-base/20 to-transparent"></div>
+		<div class="absolute inset-0 bg-linear-to-t from-bg-base/95 via-bg-base/60 to-bg-base/25"></div>
+		<div class="absolute inset-0 bg-linear-to-r from-bg-base/95 via-bg-base/45 to-transparent"></div>
 		<div class="scanlines absolute inset-0 opacity-35"></div>
 		<div class="film-grain absolute inset-0 opacity-30"></div>
 	</div>
