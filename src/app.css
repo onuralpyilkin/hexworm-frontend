@@ -114,7 +114,7 @@
 
 	/*
 	 * Faint perspective grid used behind page headers. Fades out towards the
-	 * bottom so placeholder sections stay legible.
+	 * bottom so deeper sections stay legible.
 	 */
 	.cyber-grid {
 		background-image:
